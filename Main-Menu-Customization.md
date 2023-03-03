@@ -23,13 +23,6 @@ Here is an example of the `.json`:
 	"bgY":0,
 	"scaleX":1,
 	"scaleY":1,
-	"backgroundStatic":"funkay",
-	"backgroundConfirm":"funkay",
-	"colorOnConfirm": [
-		69,
-		69,
-		69
-	],
 	"options": [
 		"story_mode",
 		"freeplay",
@@ -45,6 +38,4 @@ Here is an example of the `.json`:
 
 ## Extra Info
 
-`colorOnConfirm` uses RGB color values.
-
-Also, links are disabled for the time being.
+Links are disabled for the time being.
